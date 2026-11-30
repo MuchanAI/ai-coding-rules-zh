@@ -21,6 +21,8 @@
 
 **Codex：** 把 `AGENTS.md` 放到项目根目录，内容和 `CLAUDE.md` 一样，不用改。
 
+**搭配其他技能用：** 见 [SKILLS-GUIDE.md](SKILLS-GUIDE.md)——MarkItDown、Karpathy Guidelines、Caveman、Ponytail、Ponytail Review 各是干嘛的、怎么配合这份守则，含完整任务一圈和冲突速查表。
+
 ## 七节一览
 
 1. **先想再写** — 动手前复述目标和成功标准；不可逆的分歧先问，可逆的小事按最合理的理解做并写明假设；大改动先给 3–5 步计划加一句“最可能失败在哪”。
